@@ -1,2 +1,2 @@
 [server]
-maxUploadSize = 20  # MB per photo
+maxUploadSize = 10 # MB per photo
