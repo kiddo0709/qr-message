@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 import storage
 
 MAX_PHOTOS = 10
-MAX_MESSAGE_LENGTH = 5000
+MAX_MESSAGE_LENGTH = 20000
 MAX_PHOTO_SIDE = 1600  # pixels
 
 st.set_page_config(page_title="QR Message", page_icon="💌")
